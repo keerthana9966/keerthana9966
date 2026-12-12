@@ -95,6 +95,7 @@ keerthana = {
 
 ## 📦 More Projects
 
+- 🛡️ **[FraudShield](https://github.com/keerthana9966/fraud-detection-system)** — Real-time fraud detection system with FastAPI, Kafka, PostgreSQL, Redis, Isolation Forest + Autoencoder + SHAP, and a React/TypeScript dashboard.
 - 🤖 **[AI YouTube Summariser](https://github.com/keerthana9966/youtube-summariser)** ([Live](https://youtube-summariser-k4lk.onrender.com/)) — FastAPI + React + Tailwind app that summarizes YouTube transcripts with Gemini Flash and an extractive NLP fallback.
 - 🔍 **[Fraud Detection](https://github.com/keerthana9966/fraud-detection)** — Class-weighted LightGBM pipeline on the PaySim synthetic transaction dataset with feature engineering and a Streamlit simulator UI.
 - ⚽ **[Football Playing Style Clustering](https://github.com/keerthana9966/football-playing-style-clustering)** — Unsupervised K-Means and PCA clustering of per-90 player stats in an interactive Streamlit dashboard.
